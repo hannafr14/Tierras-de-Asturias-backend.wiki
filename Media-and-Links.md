@@ -26,16 +26,30 @@ These pages are prepared for this repository's GitHub Wiki. Commit and push loca
 
 The backend does not need product photographs to explain its architecture. [Architecture and Data](https://github.com/hannafr14/Tierras-de-Asturias-backend/wiki/Architecture-and-Data) already includes a Mermaid diagram.
 
-Optional screenshots for `docs/images/` in the backend application repository, not in this Wiki checkout:
+### Available Testing Evidence and Diagram
+
+The screenshots supplied on 2026-10-28 are stored in this Wiki's `images/` directory and embedded in [Operations and Testing](https://github.com/hannafr14/Tierras-de-Asturias-backend/wiki/Operations-and-Testing#supplied-test-results). The backend repository keeps the source copies in `docs/images/`. The original planned data-model diagram is already embedded in [Architecture and Data](https://github.com/hannafr14/Tierras-de-Asturias-backend/wiki/Architecture-and-Data#planned-data-model).
+
+| File | Content |
+|---|---|
+| [backend-tests.png](https://raw.githubusercontent.com/wiki/hannafr14/Tierras-de-Asturias-backend/images/backend-tests.png) | VS Code test summary: 196 of 196 tests passed |
+| [backend-coverage.png](https://raw.githubusercontent.com/wiki/hannafr14/Tierras-de-Asturias-backend/images/backend-coverage.png) | JaCoCo snapshot: 88% instructions and 67% branches |
+| [planned-data-model.png](https://raw.githubusercontent.com/wiki/hannafr14/Tierras-de-Asturias-backend/images/planned-data-model.png) | Original target data model, including future functionality |
+| [class-diagram.png](https://raw.githubusercontent.com/wiki/hannafr14/Tierras-de-Asturias-backend/images/class-diagram.png) | Implemented domain class diagram: seven JPA entities, fields, selected methods, and multiplicities |
+
+The class diagram also has a [scalable SVG](https://raw.githubusercontent.com/wiki/hannafr14/Tierras-de-Asturias-backend/images/class-diagram.svg) and an [editable Mermaid source](https://raw.githubusercontent.com/wiki/hannafr14/Tierras-de-Asturias-backend/diagrams/class-diagram.mmd). It is documented separately from the planned data model in [Architecture: Domain Class Diagram](https://github.com/hannafr14/Tierras-de-Asturias-backend/wiki/Architecture-and-Data#domain-class-diagram).
+
+### Optional API Screenshots
+
+The following screenshots can be stored in `docs/images/` in the backend application repository, but have not yet been supplied:
 
 | File | Content |
 |---|---|
 | `api-products.png` | Catalog GET request with a 200 response |
 | `api-validation.png` | Fictitious invalid request and 400 response |
 | `api-my-orders.png` | Demonstration own-order history |
-| `backend-tests.png` | Test summary with scope and date |
 
-Image embeds will be added when real files are available. For testing evidence, retain the report as well as any screenshot of passing tests.
+API image embeds can be added when those files are available. For testing evidence, retain the generated reports as well as screenshots; the supplied images do not establish that the test summary and coverage came from the same run.
 
 ## Privacy
 
